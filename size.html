@@ -1,0 +1,794 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabela rozmiarów | Bielizna, piżamy i stroje kąpielowe</title>
+<style>
+body {margin:0;background:#fff}
+#pl-fit{--ink:#20191d;--soft:#5a5055;--rose:#9f2852;--line:#e6dde1;--tint:#fff4f7;--petal:#f9dce6;--display:FitSerif,"Bodoni MT","Times New Roman",serif;--sans:FitText,"Segoe UI",Arial,sans-serif;container:fit / inline-size;background:white;color:var(--ink);font:400 16px/1.5 var(--sans);text-align:left;-webkit-text-size-adjust:100%;isolation:isolate}
+#pl-fit *,#pl-fit *::before,#pl-fit *::after{box-sizing:border-box}
+#pl-fit :is(h1,h2,h3,h4,p,button,table,section,aside){padding:0;margin:0;color:inherit;letter-spacing:normal;text-transform:none}
+#pl-fit [hidden],#pl-fit:not(.enhanced) .js-use{display:none!important}
+#pl-fit .stripe{height:12px;background:repeating-linear-gradient(90deg,#f6c9d9 0 18px,#fce5ed 18px 36px)}
+#pl-fit .canvas{width:min(1100px,91%);margin:0 auto;padding-bottom:48px}
+#pl-fit .masthead{display:flex;align-items:center;justify-content:center;position:relative;padding:32px 0 25px}
+#pl-fit h1,#pl-fit h2,#pl-fit h3{font:400 30px/1.23 var(--display);letter-spacing:-.026em}
+#pl-fit h1{font-size:clamp(38px,4.45cqw,56px);text-align:center}
+#pl-fit button,#pl-fit a{font:inherit;color:inherit;cursor:pointer;outline-offset:4px;text-decoration:none;box-shadow:none;background:none;border:none;border-radius:0;touch-action:manipulation;min-height:0;min-width:0}
+#pl-fit :focus-visible{outline:2px solid var(--rose);outline-offset:3px}
+#pl-fit .print-only-button{position:absolute;right:0;display:flex;gap:8px;align-items:center;font-size:14px;padding:10px 0 10px 10px}
+#pl-fit .print-only-button:hover{color:var(--rose)}
+#pl-fit .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));border-bottom:1px solid #dacfd3}
+#pl-fit .tabs a{position:relative;display:flex;align-items:center;justify-content:flex-start;flex-direction:column;gap:9px;padding:12px 2px 16px;line-height:1.25;text-align:center;font-size:15px;color:#433a3f}
+#pl-fit .tabs a svg{width:42px;height:35px}
+#pl-fit .tabs .cloth{fill:#fff}
+#pl-fit .tabs a[aria-selected=true]{color:var(--rose);font-weight:700}
+#pl-fit .tabs a[aria-selected=true] .cloth{fill:#f9cedd}
+#pl-fit .tabs a[aria-selected=true]::after{content:"";position:absolute;bottom:-1px;height:3px;width:100%;background:var(--rose)}
+#pl-fit .category{margin-top:36px;scroll-margin-top:12px}
+#pl-fit .layout{display:grid;grid-template-columns:minmax(0,1fr) 33.8%;column-gap:clamp(24px,4.1cqw,54px);align-items:start}
+#pl-fit .cat-name{text-align:center;font-size:33px;margin:0 0 20px}
+#pl-fit.enhanced .cat-name{display:none}
+#pl-fit .headrow{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:42px}
+#pl-fit .switch{display:inline-flex;align-items:stretch;background:#fff;border:1px solid #d7cdd1;border-radius:30px;flex-shrink:0;padding:3px}
+#pl-fit .switch button{height:32px;min-width:52px;line-height:1;padding:0 12px;font-size:14px;border-radius:30px}
+#pl-fit .switch button[aria-pressed=true]{background:var(--petal);color:#621a37;font-weight:700}
+#pl-fit .swim-options{display:flex;justify-content:center;margin:-10px auto 22px}
+#pl-fit .swim button{min-width:132px;height:34px}
+#pl-fit .intro{margin:7px 0 20px;font-size:15px;color:var(--soft)}
+#pl-fit .bandlist{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:9px;margin-bottom:23px}
+#pl-fit .bandlist button{border:1px solid #cec4c8;border-radius:4px;background:#fff;font-size:16px;height:44px;line-height:1}
+#pl-fit .bandlist button[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:#fff;font-weight:700}
+#pl-fit table{border-collapse:separate;border-spacing:0;width:100%;max-width:none;table-layout:fixed;text-align:center;font-variant-numeric:tabular-nums;font-size:16px;color:var(--ink);border:1px solid var(--line);border-radius:5px;overflow:hidden;box-shadow:none}
+#pl-fit :is(td,th){background:#fff;color:inherit;text-align:center;vertical-align:middle;padding:10px 4px;line-height:1.35;border:0;border-bottom:1px solid var(--line);font-size:inherit;height:46px;font-weight:400;letter-spacing:normal;overflow-wrap:anywhere}
+#pl-fit thead th{background:#fce5ed;font-weight:700;font-size:15px;color:#3c2530;border-color:#efcedb}
+#pl-fit tbody th{font-weight:700}
+#pl-fit tbody tr:last-child>*{border-bottom:none}
+#pl-fit [data-scale=us] tbody th{font-weight:400}
+#pl-fit [data-scale=us] td:nth-child(2){font-weight:700}
+#pl-fit .alpha-table :is(td,th):last-child{width:42%}
+#pl-fit :is(.apparel,.bottoms) :is(td,th):first-child{width:17%}
+#pl-fit :is(.apparel,.bottoms) :is(td,th):nth-child(2){width:12%}
+#pl-fit :is(.apparel,.bottoms) :is(td,th){height:54px}
+#pl-fit .hint{margin-top:18px;display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--soft);line-height:1.55}
+#pl-fit .hint svg{color:var(--rose);margin-top:2px;flex-shrink:0}
+#pl-fit .fineprint{font-size:13px;margin:12px 0 0 28px;color:#665961}
+#pl-fit .measurements{background:var(--tint);border-radius:6px;padding:25px clamp(22px,2.4cqw,34px) 28px}
+#pl-fit .measurements h3{text-align:center;font-size:28px}
+#pl-fit .fit-drawing{display:block;width:100%;max-width:288px;height:auto;margin:21px auto 23px;overflow:hidden}
+#pl-fit .drawing-full{max-width:200px}
+#pl-fit .anatomy{stroke-width:1.35;stroke:#8e747d}
+#pl-fit .shade{stroke:none;fill:#ac4d6c;fill-opacity:.11}
+#pl-fit .measure{display:flex;gap:12px}
+#pl-fit .measure+.measure{margin-top:17px}
+#pl-fit .measure .marker{display:inline-flex;align-items:center;justify-content:center;font-weight:700;font-size:13px;background:var(--rose);color:#fff;width:24px;height:24px;flex-shrink:0;border-radius:50%}
+#pl-fit .measure h4{font:700 16px/1.48 var(--sans)}
+#pl-fit .measure p{margin-top:3px;color:#504449;font-size:14px;line-height:1.52}
+#pl-fit .shoe-content{max-width:710px;margin:0 auto}
+#pl-fit .small-size{display:none;text-decoration:none}
+#pl-fit .intro b{white-space:nowrap}
+#pl-fit .body-box :is(td,th){font-variant-numeric:tabular-nums}
+#pl-fit .category:focus-visible{outline:2px solid var(--rose);outline-offset:5px}
+#pl-fit:not(.enhanced) :is(.layout,.band-data,.body-data){margin:22px 0}
+#pl-fit caption{text-align:left;margin-bottom:9px;font-weight:700;font-size:14px}
+#pl-fit.enhanced caption{position:absolute;clip-path:inset(50%);white-space:nowrap;width:1px;height:1px;overflow:hidden}
+@media(hover:hover){
+ #pl-fit .bandlist button:hover:not([aria-pressed=true]){border-color:var(--rose);color:var(--rose);background:var(--tint)}
+ #pl-fit .tabs a:hover,#pl-fit .switch button:hover{color:var(--rose)}
+ #pl-fit tbody tr:hover>*{background:#fff1f6}
+}
+@container fit (max-width:970px){
+ #pl-fit .canvas{width:93%}
+ #pl-fit .tabs a{font-size:14px}
+ #pl-fit .measurements{padding:22px 20px 24px}
+ #pl-fit .measurements h3,#pl-fit h2{font-size:25px}
+ #pl-fit .layout{grid-template-columns:minmax(0,1fr) 35%;column-gap:24px}
+ #pl-fit .bandlist{gap:6px}
+ #pl-fit .apparel{font-size:14px}
+}
+@container fit (max-width:800px){
+ #pl-fit .canvas{max-width:680px;width:92%}
+ #pl-fit .layout{grid-template-columns:minmax(0,1fr);row-gap:24px}
+ #pl-fit .tabs{grid-template-columns:repeat(3,1fr);row-gap:3px}
+ #pl-fit .tabs a{padding:10px 1px;gap:6px}
+ #pl-fit .tabs a:nth-child(-n+3){border-bottom:1px solid var(--line)}
+ #pl-fit .tabs a svg{width:36px;height:29px}
+ #pl-fit .category{margin-top:24px}
+ #pl-fit .masthead{padding:22px 0 15px}
+ #pl-fit .measurements{display:grid;grid-template-columns:39% 1fr;align-items:center;gap:18px}
+ #pl-fit .measurements h3{grid-column:1/-1}
+ #pl-fit .fit-drawing{margin:0 auto}
+ #pl-fit .apparel{font-size:15px}
+}
+@container fit (max-width:570px){
+ #pl-fit .stripe{height:8px;background-size:auto}
+ #pl-fit .canvas{padding-bottom:24px}
+ #pl-fit .masthead{padding:21px 0 14px}
+ #pl-fit h1{font-size:clamp(26px,8.2cqw,37px)}
+ #pl-fit .print-only-button{padding:10px 0 10px 10px;justify-content:flex-end;width:40px;height:42px}
+ #pl-fit .print-only-button span{display:none}
+ #pl-fit .print-only-button svg{width:17px}
+ #pl-fit .tabs a{font-size:clamp(11.5px,3.28cqw,14px);gap:5px}
+ #pl-fit .tabs a svg{width:34px;height:27px}
+ #pl-fit .tabs a[aria-selected=true]::after{height:2px}
+ #pl-fit .category{margin-top:21px}
+ #pl-fit .headrow{min-height:38px;gap:6px}
+ #pl-fit h2{font-size:clamp(21px,5.9cqw,26px)}
+ #pl-fit .switch button{min-width:44px;height:30px;padding:0 9px;font-size:13px}
+ #pl-fit .swim button{min-width:110px}
+ #pl-fit .swim-options{margin:0 auto 18px}
+ #pl-fit .intro{font-size:14px;margin:7px 0 15px}
+ #pl-fit .bandlist{grid-template-columns:repeat(4,1fr);grid-auto-flow:row;gap:7px;margin-bottom:17px}
+ #pl-fit .bandlist button{font-size:15px;height:40px}
+ #pl-fit table{font-size:15px}
+ #pl-fit thead th{font-size:14px}
+ #pl-fit :is(td,th){height:40px;padding:8px 2px}
+ #pl-fit :is(.apparel,.bottoms){font-size:clamp(12px,3.45cqw,15px)}
+ #pl-fit :is(.apparel,.bottoms) :is(td,th){height:44px;font-size:inherit;padding:8px 1px}
+ #pl-fit :is(.apparel,.bottoms) :is(td,th):nth-child(2){width:14%}
+ #pl-fit .bottoms{font-size:clamp(13px,3.55cqw,15px)}
+ #pl-fit .hint{font-size:13px;gap:8px;margin-top:15px}
+ #pl-fit .fineprint{margin:9px 0 0 26px}
+ #pl-fit .measurements{display:block}
+ #pl-fit .fit-drawing{margin:16px auto 20px;max-width:260px}
+ #pl-fit .drawing-full{max-width:194px}
+ #pl-fit .measure+.measure{margin-top:14px}
+}
+@container fit (max-width:430px){
+ #pl-fit .wide-size{display:none}
+ #pl-fit .small-size{display:inline}
+ #pl-fit .apparel :is(td,th):first-child{width:15%}
+ #pl-fit .apparel :is(td,th):nth-child(2){width:13%}
+ #pl-fit .bottoms :is(td,th):first-child{width:19%}
+ #pl-fit .bottoms :is(td,th):nth-child(2){width:16%}
+}
+@media print{
+ #pl-fit{print-color-adjust:exact;-webkit-print-color-adjust:exact;container-type:normal}
+ #pl-fit .canvas{width:100%;max-width:none;padding:0}
+ #pl-fit .masthead{padding:8px}
+ #pl-fit .stripe,#pl-fit .tabs,#pl-fit .js-use,#pl-fit .swim-options{display:none!important}
+ #pl-fit h1{font-size:26pt}
+ #pl-fit .category{margin:8px 0;break-before:page}
+ #pl-fit .category:first-of-type,#pl-fit.enhanced .category{break-before:auto}
+ #pl-fit.enhanced .cat-name{display:block;margin-bottom:12px;font-size:18pt}
+ #pl-fit .headrow h2{font-size:16pt}
+ #pl-fit .layout{grid-template-columns:1fr;row-gap:14px}
+ #pl-fit .measurements{display:grid;grid-template-columns:175px 1fr;column-gap:22px;padding:14px;align-items:center;break-inside:avoid}
+ #pl-fit .measurements h3{grid-column:1/-1;font-size:16pt;margin-bottom:6px}
+ #pl-fit .measure p,#pl-fit .hint,#pl-fit .fineprint{font-size:10pt}
+ #pl-fit .measure+.measure{margin-top:6px}
+ #pl-fit .fit-drawing{margin:0 auto;max-height:190px}
+ #pl-fit table{break-inside:avoid}
+ #pl-fit :is(td,th),#pl-fit :is(.apparel,.bottoms) :is(td,th){height:31px;padding:5px;font-size:11pt}
+ #pl-fit.enhanced caption{position:static;clip-path:none;white-space:normal;width:auto;height:auto}
+}
+
+</style>
+<style>
+/* Bodoni Moda — Copyright 2020 The Bodoni Moda Project Authors (https://github.com/indestructible-type/Bodoni)
+DM Sans — Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+PREAMBLE
+
+The goals of the Open Font License (OFL) are to stimulate
+worldwide development of collaborative font projects,
+to support the font creation efforts
+of academic and linguistic communities,
+and to provide a free and open framework
+in which fonts may be shared and improved
+in partnership with others.
+
+The OFL allows the licensed fonts to be used, studied,
+modified and redistributed freely
+as long as they are not sold by themselves.
+The fonts, including any derivative works,
+can be bundled, embedded,
+redistributed and/or sold with any software
+provided that any reserved names are not used
+by derivative works.
+The fonts and derivatives, however,
+cannot be released under any other type of license.
+The requirement for fonts to remain under this license
+does not apply to any document
+created using the fonts or their derivatives.
+
+DEFINITIONS
+
+"Font Software" refers to the set of files
+released by the Copyright Holder(s) under this license
+and clearly marked as such.
+This may include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such
+after the copyright statement(s).
+
+"Original Version" refers to the collection
+of Font Software components
+as distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative
+made by adding to, deleting, or substituting --
+in part or in whole --
+any of the components of the Original Version,
+by changing formats
+or by porting the Font Software to a new environment.
+
+"Author" refers to any designer, engineer, programmer,
+technical writer or other person
+who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+
+Permission is hereby granted, free of charge,
+to any person obtaining a copy of the Font Software,
+to use, study, copy, merge, embed, modify, redistribute,
+and sell modified and unmodified copies of the Font Software,
+subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions,
+may be sold by itself.
+
+2) Original or Modified Versions of the Font Software
+may be bundled, redistributed and/or sold with any software,
+provided that each copy contains the above copyright notice
+and this license.
+These can be included either as stand-alone text files,
+human-readable headers or in the appropriate
+machine-readable metadata fields within text or binary files
+as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use
+the Reserved Font Name(s)
+unless explicit written permission is granted
+by the corresponding Copyright Holder.
+This restriction only applies to the primary font name
+as presented to the users.
+
+4) The name(s) of the Copyright Holder(s)
+or the Author(s) of the Font Software
+shall not be used to promote,
+endorse or advertise any Modified Version,
+except to acknowledge the contribution(s)
+of the Copyright Holder(s) and the Author(s)
+or with their explicit written permission.
+
+5) The Font Software,
+modified or unmodified, in part or in whole,
+must be distributed entirely under this license,
+and must not be distributed under any other license.
+The requirement for fonts to remain under this license
+does not apply to any document
+created using the Font Software.
+
+TERMINATION
+
+This license becomes null and void
+if any of the above conditions are not met.
+
+DISCLAIMER
+
+THE FONT SOFTWARE IS PROVIDED "AS IS",
+WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO
+ANY WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE
+FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT,
+INCIDENTAL, OR CONSEQUENTIAL DAMAGES,
+WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE,
+ARISING FROM, OUT OF THE USE OR INABILITY TO USE
+THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE. */
+@font-face{font-family:FitSerif;src:url("data:font/woff;base64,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") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:FitText;src:url("data:font/woff;base64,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") format("woff");font-weight:400;font-display:swap}
+@font-face{font-family:FitText;src:url("data:font/woff;base64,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") format("woff");font-weight:700;font-display:swap}
+</style>
+</head>
+<body>
+<main id="pl-fit" lang="pl">
+<div class="stripe"></div>
+<div class="canvas">
+<header class="masthead"><h1>Tabela rozmiarów</h1><button class="print-only-button js-use" type="button" aria-label="Drukuj wybraną kategorię"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9V3h12v6M6 17H2v-7q0-2 2-2h16q2 0 2 2v7h-4M6 14h12v7H6zM17 11h1.2"/></svg><span>Drukuj</span></button></header>
+<nav class="tabs" aria-label="Kategorie produktów"><a id="fit-nav-0" href="#fit-biustonosze"><svg viewBox="0 0 44 35" width="44" height="35" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M6 17V5q0-2 2-2t2 2v9m28 3V5q0-2-2-2t-2 2v9"/>
+<path class="cloth" d="M22 24C18 18 14 14 9 12Q3 14 3 22c0 5 3 8 9.5 8q6.5 0 9.5-4 3 4 9.5 4C38 30 41 27 41 22q0-8-6-10-8 3-13 12Z"/>
+<path d="M4 17q5 0 8 3t8 3m20-6q-5 0-8 3t-8 3M21 24l-2-2m4 2 2-2" stroke-width="1.1"/></svg><span>Biustonosze</span></a>
+<a id="fit-nav-1" href="#fit-braletki"><svg viewBox="0 0 44 35" width="44" height="35" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path class="cloth" d="M5 22C8 16 8 7 10 4h4c1 9 3 12 8 15 5-3 7-6 8-15h4c2 3 2 12 5 18l-1 8H6Z"/>
+<path d="M5 23q10 4 17 0 7 4 17 0M22 19v4M11 9q1 9 7 12M33 9q-1 9-7 12M6 27q8 2 16 0 8 2 16 0" stroke-width="1.15"/></svg><span>Braletki</span></a>
+<a id="fit-nav-2" href="#fit-majtki"><svg viewBox="0 0 44 35" width="44" height="35" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path class="cloth" d="M3 7q19 6 38 0l-1 7q-12 3-14 15a18 18 0 0 1-8 0Q16 17 4 14Z"/>
+<path d="M4 11q18 5 36 0M9 13q8 4 11 15M35 13q-8 4-11 15M22 14l-2 2m2-2 2 2" stroke-width="1.1"/></svg><span>Majtki</span></a>
+<a id="fit-nav-3" href="#fit-pizamy"><svg viewBox="0 0 44 35" width="44" height="35" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path class="cloth" d="M15 3l-7 3-6 11 6 3 3-5-1 16q12 2 24 0l-1-16 3 5 6-3-6-11-7-3-7 1Z"/>
+<path d="m15 3 7 12 7-12M16 3l-2 5 3 .5-1 2 6 5 6-5-1-2 3-.5-2-5M22 15v17M4 15l5 3m31-3-5 3M26 17h5v5q-3 2-5 0Z" stroke-width="1.05"/><path d="M20 19h.1M20 24h.1M20 29h.1" stroke-width="1.7"/></svg><span>Piżamy i odzież</span></a>
+<a id="fit-nav-4" href="#fit-bikini"><svg viewBox="0 0 44 35" width="44" height="35" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M13 6l2-5m16 5-2-5M4 14h36M8 21l-4 3m4-3-5-2m33 2 4 3m-4-3 5-2"/>
+<path class="cloth" d="M6 14q2-6 7-9 3 1 7 9-6 5-14 0Zm32 0q-2-6-7-9-3 1-7 9 6 5 14 0ZM8 21q14 4 28 0-9 5-11 11h-6Q17 26 8 21Z"/></svg><span>Stroje kąpielowe</span></a>
+<a id="fit-nav-5" href="#fit-kapcie"><svg viewBox="0 0 44 35" width="44" height="35" fill="none" stroke="currentColor" stroke-width="1.45" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><g transform="rotate(13 22 17)"><path class="cloth" d="M12 3C7 3 4 7 5 13l2 13c1 8 12 7 12-1l1-13q.2-9-8-9ZM32 3c-5 0-8 3-8 9l1 13c0 8 11 9 12 1l2-13C40 7 37 3 32 3Z"/>
+<path d="M5 11q7-4 15 0M6 17q7-4 14 0M24 11q8-4 15 0M24 17q7-4 14 0M8 12l1 2m3-3v2m4-2-1 2m12-1 1 2m3-3v2m4-2-1 2" stroke-width="1.1"/></g></svg><span>Kapcie i klapki</span></a></nav>
+<section id="fit-biustonosze" class="category" aria-labelledby="fit-nav-0"><h2 class="cat-name">Biustonosze</h2>
+<div class="layout"><div class="chart"><div class="band-box" data-scale="eu">
+<div class="headrow"><h2>Obwód na metce</h2><div class="switch js-use system" role="group" aria-label="Rozmiar na metce"><button type="button" data-sel="0" aria-pressed="true">EU</button><button type="button" data-sel="1" aria-pressed="false">US</button></div></div>
+<p class="intro js-use">Wybierz liczbę przed literą miseczki, np. <b class="num">75</b> dla <b class="example">75B</b>.</p>
+<div class="bandlist js-use" role="group" aria-label="Wybierz obwód biustonosza"><button type="button" data-eu="65" data-us="30" aria-pressed="false">65</button><button type="button" data-eu="70" data-us="32" aria-pressed="false">70</button><button type="button" data-eu="75" data-us="34" aria-pressed="true">75</button><button type="button" data-eu="80" data-us="36" aria-pressed="false">80</button><button type="button" data-eu="85" data-us="38" aria-pressed="false">85</button><button type="button" data-eu="90" data-us="40" aria-pressed="false">90</button><button type="button" data-eu="95" data-us="42" aria-pressed="false">95</button><button type="button" data-eu="100" data-us="44" aria-pressed="false">100</button></div>
+<div class="results" aria-live="polite"><div class="band-data" data-band="65"><table class="bra-table"><caption>Biustonosze · Obwód EU 65 / US 30</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">65AA</th><td>30AA</td><td>30AA</td><td>80AA</td></tr>
+<tr><th scope="row">65A</th><td>30A</td><td>30A</td><td>80A</td></tr>
+<tr><th scope="row">65B</th><td>30B</td><td>30B</td><td>80B</td></tr>
+<tr><th scope="row">65C</th><td>30C</td><td>30C</td><td>80C</td></tr>
+<tr><th scope="row">65D</th><td>30D</td><td>30D</td><td>80D</td></tr>
+<tr><th scope="row">65E</th><td>30DD</td><td>30DD</td><td>80E</td></tr>
+<tr><th scope="row">65F</th><td>30DDD</td><td>30E</td><td>80F</td></tr>
+</tbody></table></div><div class="band-data" data-band="70"><table class="bra-table"><caption>Biustonosze · Obwód EU 70 / US 32</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">70AA</th><td>32AA</td><td>32AA</td><td>85AA</td></tr>
+<tr><th scope="row">70A</th><td>32A</td><td>32A</td><td>85A</td></tr>
+<tr><th scope="row">70B</th><td>32B</td><td>32B</td><td>85B</td></tr>
+<tr><th scope="row">70C</th><td>32C</td><td>32C</td><td>85C</td></tr>
+<tr><th scope="row">70D</th><td>32D</td><td>32D</td><td>85D</td></tr>
+<tr><th scope="row">70E</th><td>32DD</td><td>32DD</td><td>85E</td></tr>
+<tr><th scope="row">70F</th><td>32DDD</td><td>32E</td><td>85F</td></tr>
+</tbody></table></div><div class="band-data" data-band="75"><table class="bra-table"><caption>Biustonosze · Obwód EU 75 / US 34</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">75AA</th><td>34AA</td><td>34AA</td><td>90AA</td></tr>
+<tr><th scope="row">75A</th><td>34A</td><td>34A</td><td>90A</td></tr>
+<tr><th scope="row">75B</th><td>34B</td><td>34B</td><td>90B</td></tr>
+<tr><th scope="row">75C</th><td>34C</td><td>34C</td><td>90C</td></tr>
+<tr><th scope="row">75D</th><td>34D</td><td>34D</td><td>90D</td></tr>
+<tr><th scope="row">75E</th><td>34DD</td><td>34DD</td><td>90E</td></tr>
+<tr><th scope="row">75F</th><td>34DDD</td><td>34E</td><td>90F</td></tr>
+</tbody></table></div><div class="band-data" data-band="80"><table class="bra-table"><caption>Biustonosze · Obwód EU 80 / US 36</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">80AA</th><td>36AA</td><td>36AA</td><td>95AA</td></tr>
+<tr><th scope="row">80A</th><td>36A</td><td>36A</td><td>95A</td></tr>
+<tr><th scope="row">80B</th><td>36B</td><td>36B</td><td>95B</td></tr>
+<tr><th scope="row">80C</th><td>36C</td><td>36C</td><td>95C</td></tr>
+<tr><th scope="row">80D</th><td>36D</td><td>36D</td><td>95D</td></tr>
+<tr><th scope="row">80E</th><td>36DD</td><td>36DD</td><td>95E</td></tr>
+<tr><th scope="row">80F</th><td>36DDD</td><td>36E</td><td>95F</td></tr>
+</tbody></table></div><div class="band-data" data-band="85"><table class="bra-table"><caption>Biustonosze · Obwód EU 85 / US 38</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">85AA</th><td>38AA</td><td>38AA</td><td>100AA</td></tr>
+<tr><th scope="row">85A</th><td>38A</td><td>38A</td><td>100A</td></tr>
+<tr><th scope="row">85B</th><td>38B</td><td>38B</td><td>100B</td></tr>
+<tr><th scope="row">85C</th><td>38C</td><td>38C</td><td>100C</td></tr>
+<tr><th scope="row">85D</th><td>38D</td><td>38D</td><td>100D</td></tr>
+<tr><th scope="row">85E</th><td>38DD</td><td>38DD</td><td>100E</td></tr>
+<tr><th scope="row">85F</th><td>38DDD</td><td>38E</td><td>100F</td></tr>
+</tbody></table></div><div class="band-data" data-band="90"><table class="bra-table"><caption>Biustonosze · Obwód EU 90 / US 40</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">90AA</th><td>40AA</td><td>40AA</td><td>105AA</td></tr>
+<tr><th scope="row">90A</th><td>40A</td><td>40A</td><td>105A</td></tr>
+<tr><th scope="row">90B</th><td>40B</td><td>40B</td><td>105B</td></tr>
+<tr><th scope="row">90C</th><td>40C</td><td>40C</td><td>105C</td></tr>
+<tr><th scope="row">90D</th><td>40D</td><td>40D</td><td>105D</td></tr>
+<tr><th scope="row">90E</th><td>40DD</td><td>40DD</td><td>105E</td></tr>
+<tr><th scope="row">90F</th><td>40DDD</td><td>40E</td><td>105F</td></tr>
+</tbody></table></div><div class="band-data" data-band="95"><table class="bra-table"><caption>Biustonosze · Obwód EU 95 / US 42</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">95AA</th><td>42AA</td><td>42AA</td><td>110AA</td></tr>
+<tr><th scope="row">95A</th><td>42A</td><td>42A</td><td>110A</td></tr>
+<tr><th scope="row">95B</th><td>42B</td><td>42B</td><td>110B</td></tr>
+<tr><th scope="row">95C</th><td>42C</td><td>42C</td><td>110C</td></tr>
+<tr><th scope="row">95D</th><td>42D</td><td>42D</td><td>110D</td></tr>
+<tr><th scope="row">95E</th><td>42DD</td><td>42DD</td><td>110E</td></tr>
+<tr><th scope="row">95F</th><td>42DDD</td><td>42E</td><td>110F</td></tr>
+</tbody></table></div><div class="band-data" data-band="100"><table class="bra-table"><caption>Biustonosze · Obwód EU 100 / US 44</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th><th scope="col">FR</th></tr></thead><tbody>
+<tr><th scope="row">100AA</th><td>44AA</td><td>44AA</td><td>115AA</td></tr>
+<tr><th scope="row">100A</th><td>44A</td><td>44A</td><td>115A</td></tr>
+<tr><th scope="row">100B</th><td>44B</td><td>44B</td><td>115B</td></tr>
+<tr><th scope="row">100C</th><td>44C</td><td>44C</td><td>115C</td></tr>
+<tr><th scope="row">100D</th><td>44D</td><td>44D</td><td>115D</td></tr>
+<tr><th scope="row">100E</th><td>44DD</td><td>44DD</td><td>115E</td></tr>
+<tr><th scope="row">100F</th><td>44DDD</td><td>44E</td><td>115F</td></tr>
+</tbody></table></div></div></div><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Z tabeli możesz też skorzystać przy wyborze biustonosza sportowego lub góry od bikini z oznaczeniem takim jak 75B.</p></div></div><aside class="measurements g-bra"><h3>Jak się zmierzyć?</h3><svg aria-hidden="true" class="fit-drawing drawing-bra" viewBox="0 -1 320 260" fill="none" stroke="#3f3036" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/><g transform="translate(320 0)scale(-1 1)"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/></g><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/><g transform="translate(320 0)scale(-1 1)"><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/></g><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/><g transform="translate(320 0)scale(-1 1)"><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/></g><path class="anatomy" d="M159 235q-2 8 2 7l1-2"/><g stroke="#b12f5d"><path d="M96 76 Q160 85 224 76v8Q160 93 96 84Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M97 78.3Q160 87.3 223 78.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M25 80H96" stroke-width="1.5"/><circle cx="25" cy="80" r="15" fill="#9f2852" stroke="none"/><text x="25" y="85.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">A</text></g><g stroke="#b12f5d"><path d="M93 114 Q160 123 227 114v8Q160 131 93 122Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M94 116.3Q160 125.3 226 116.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 118H227" stroke-width="1.5"/><circle cx="295" cy="118" r="15" fill="#9f2852" stroke="none"/><text x="295" y="123.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">B</text></g></svg><div class="steps"><div class="measure"><span class="marker">A</span><div><h4>Nad biustem</h4><p>Załóż biustonosz bez usztywnienia. Poprowadź miarkę od zapięcia pod pachami do miejsca, gdzie ramiączka łączą się z miseczkami.</p></div></div><div class="measure"><span class="marker">B</span><div><h4>W biuście</h4><p>Zmierz obwód w najszerszym miejscu biustu. Opuść ramiona i oddychaj swobodnie. Miarka nie powinna uciskać.</p></div></div></div></aside></div>
+</section>
+<section id="fit-braletki" class="category" aria-labelledby="fit-nav-1"><h2 class="cat-name">Braletki</h2>
+<div class="layout"><div class="chart"><div class="band-box" data-scale="eu">
+<div class="headrow"><h2>Rozmiar braletki</h2><div class="switch js-use system" role="group" aria-label="Rozmiar na metce"><button type="button" data-sel="0" aria-pressed="true">EU</button><button type="button" data-sel="1" aria-pressed="false">US</button></div></div>
+<p class="intro js-use">Wybierz obwód z metki biustonosza i odszukaj swoją miseczkę w tabeli.</p>
+<div class="bandlist js-use" role="group" aria-label="Wybierz obwód biustonosza"><button type="button" data-eu="65" data-us="30" aria-pressed="false">65</button><button type="button" data-eu="70" data-us="32" aria-pressed="false">70</button><button type="button" data-eu="75" data-us="34" aria-pressed="true">75</button><button type="button" data-eu="80" data-us="36" aria-pressed="false">80</button><button type="button" data-eu="85" data-us="38" aria-pressed="false">85</button><button type="button" data-eu="90" data-us="40" aria-pressed="false">90</button><button type="button" data-eu="95" data-us="42" aria-pressed="false">95</button></div>
+<div class="results" aria-live="polite"><div class="band-data" data-band="65"><table class="alpha-table"><caption>Braletki · Obwód EU 65 / US 30</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">65AA</th><td>30AA</td><td>XXS</td></tr>
+<tr><th scope="row">65A</th><td>30A</td><td>XXS</td></tr>
+<tr><th scope="row">65B</th><td>30B</td><td>XXS</td></tr>
+<tr><th scope="row">65C</th><td>30C</td><td>XS</td></tr>
+</tbody></table></div><div class="band-data" data-band="70"><table class="alpha-table"><caption>Braletki · Obwód EU 70 / US 32</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">70AA</th><td>32AA</td><td>XXS</td></tr>
+<tr><th scope="row">70A</th><td>32A</td><td>XS</td></tr>
+<tr><th scope="row">70B</th><td>32B</td><td>XS</td></tr>
+<tr><th scope="row">70C</th><td>32C</td><td>S</td></tr>
+<tr><th scope="row">70D</th><td>32D</td><td>S</td></tr>
+<tr><th scope="row">70E</th><td>32DD</td><td>S-DD / Curvy XS</td></tr>
+<tr><th scope="row">70F</th><td>32DDD</td><td>Curvy XS</td></tr>
+<tr><th scope="row"><span title="Brak oznaczenia EU w tabeli">—</span></th><td>32G</td><td>Curvy S</td></tr>
+</tbody></table></div><div class="band-data" data-band="75"><table class="alpha-table"><caption>Braletki · Obwód EU 75 / US 34</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">75AA</th><td>34AA</td><td>XS</td></tr>
+<tr><th scope="row">75A</th><td>34A</td><td>S</td></tr>
+<tr><th scope="row">75B</th><td>34B</td><td>S</td></tr>
+<tr><th scope="row">75C</th><td>34C</td><td>M</td></tr>
+<tr><th scope="row">75D</th><td>34D</td><td>M</td></tr>
+<tr><th scope="row">75E</th><td>34DD</td><td>S-DD / Curvy XS</td></tr>
+<tr><th scope="row">75F</th><td>34DDD</td><td>Curvy S</td></tr>
+<tr><th scope="row"><span title="Brak oznaczenia EU w tabeli">—</span></th><td>34G</td><td>Curvy S</td></tr>
+</tbody></table></div><div class="band-data" data-band="80"><table class="alpha-table"><caption>Braletki · Obwód EU 80 / US 36</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">80A</th><td>36A</td><td>M</td></tr>
+<tr><th scope="row">80B</th><td>36B</td><td>M</td></tr>
+<tr><th scope="row">80C</th><td>36C</td><td>L</td></tr>
+<tr><th scope="row">80D</th><td>36D</td><td>L</td></tr>
+<tr><th scope="row">80E</th><td>36DD</td><td>M-DD / Curvy M</td></tr>
+<tr><th scope="row">80F</th><td>36DDD</td><td>Curvy M</td></tr>
+<tr><th scope="row"><span title="Brak oznaczenia EU w tabeli">—</span></th><td>36G</td><td>Curvy L</td></tr>
+</tbody></table></div><div class="band-data" data-band="85"><table class="alpha-table"><caption>Braletki · Obwód EU 85 / US 38</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">85B</th><td>38B</td><td>L</td></tr>
+<tr><th scope="row">85C</th><td>38C</td><td>L</td></tr>
+<tr><th scope="row">85D</th><td>38D</td><td>XL</td></tr>
+<tr><th scope="row">85E</th><td>38DD</td><td>Curvy M</td></tr>
+<tr><th scope="row">85F</th><td>38DDD</td><td>Curvy L</td></tr>
+<tr><th scope="row"><span title="Brak oznaczenia EU w tabeli">—</span></th><td>38G</td><td>Curvy L</td></tr>
+</tbody></table></div><div class="band-data" data-band="90"><table class="alpha-table"><caption>Braletki · Obwód EU 90 / US 40</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">90B</th><td>40B</td><td>XL</td></tr>
+<tr><th scope="row">90C</th><td>40C</td><td>XL</td></tr>
+<tr><th scope="row">90D</th><td>40D</td><td>XXL</td></tr>
+<tr><th scope="row">90E</th><td>40DD</td><td>Curvy XL</td></tr>
+<tr><th scope="row">90F</th><td>40DDD</td><td>Curvy XL</td></tr>
+<tr><th scope="row"><span title="Brak oznaczenia EU w tabeli">—</span></th><td>40G</td><td>Curvy XXL</td></tr>
+</tbody></table></div><div class="band-data" data-band="95"><table class="alpha-table"><caption>Braletki · Obwód EU 95 / US 42</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Braletka</th></tr></thead><tbody>
+<tr><th scope="row">95C</th><td>42C</td><td>XXL</td></tr>
+<tr><th scope="row">95D</th><td>42D</td><td>XXL</td></tr>
+<tr><th scope="row">95E</th><td>42DD</td><td>Curvy XL</td></tr>
+<tr><th scope="row">95F</th><td>42DDD</td><td>Curvy XXL</td></tr>
+<tr><th scope="row"><span title="Brak oznaczenia EU w tabeli">—</span></th><td>42G</td><td>Curvy XXL</td></tr>
+</tbody></table></div></div></div><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Jeśli tabela podaje dwa oznaczenia, wybierz to, które występuje przy danym modelu. Kreska oznacza brak potwierdzonego odpowiednika EU.</p></div></div><aside class="measurements g-bra"><h3>Jak się zmierzyć?</h3><svg aria-hidden="true" class="fit-drawing drawing-bra" viewBox="0 -1 320 260" fill="none" stroke="#3f3036" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/><g transform="translate(320 0)scale(-1 1)"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/></g><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/><g transform="translate(320 0)scale(-1 1)"><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/></g><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/><g transform="translate(320 0)scale(-1 1)"><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/></g><path class="anatomy" d="M159 235q-2 8 2 7l1-2"/><g stroke="#b12f5d"><path d="M96 76 Q160 85 224 76v8Q160 93 96 84Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M97 78.3Q160 87.3 223 78.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M25 80H96" stroke-width="1.5"/><circle cx="25" cy="80" r="15" fill="#9f2852" stroke="none"/><text x="25" y="85.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">A</text></g><g stroke="#b12f5d"><path d="M93 114 Q160 123 227 114v8Q160 131 93 122Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M94 116.3Q160 125.3 226 116.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 118H227" stroke-width="1.5"/><circle cx="295" cy="118" r="15" fill="#9f2852" stroke="none"/><text x="295" y="123.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">B</text></g></svg><div class="steps"><div class="measure"><span class="marker">A</span><div><h4>Nad biustem</h4><p>Załóż biustonosz bez usztywnienia. Poprowadź miarkę od zapięcia pod pachami do miejsca, gdzie ramiączka łączą się z miseczkami.</p></div></div><div class="measure"><span class="marker">B</span><div><h4>W biuście</h4><p>Zmierz obwód w najszerszym miejscu biustu. Opuść ramiona i oddychaj swobodnie. Miarka nie powinna uciskać.</p></div></div></div></aside></div>
+</section>
+<section id="fit-majtki" class="category" aria-labelledby="fit-nav-2"><h2 class="cat-name">Majtki</h2>
+<div class="layout"><div class="chart"><div class="body-box"><div class="headrow"><h2>Rozmiar majtek</h2><div class="switch js-use units" role="group" aria-label="Jednostka miary"><button type="button" data-sel="0" aria-pressed="true">cm</button><button type="button" data-sel="1" aria-pressed="false">cale</button></div></div><p class="intro">Porównaj obwód talii i bioder z wymiarami w tabeli.</p><div class="body-data" data-unit="cm"><table class="bottoms"><caption>Rozmiar majtek · cm</caption><thead><tr><th scope="col"><span class="wide-size">Rozmiar</span><abbr class="small-size" title="Rozmiar">Rozm.</abbr></th><th scope="col">US</th><th scope="col">Talia</th><th scope="col">Biodra</th></tr></thead><tbody>
+<tr><th scope="row">XXS</th><td>00</td><td>58,4</td><td>85</td></tr>
+<tr><th scope="row">XS</th><td>0–2</td><td>61–63,5</td><td>87–90</td></tr>
+<tr><th scope="row">S</th><td>4–6</td><td>66–68,5</td><td>92,5–95</td></tr>
+<tr><th scope="row">M</th><td>8–10</td><td>71–73,5</td><td>98–100</td></tr>
+<tr><th scope="row">L</th><td>12–14</td><td>77,5–81</td><td>104–108</td></tr>
+<tr><th scope="row">XL</th><td>16–18</td><td>86,5–91,4</td><td>113–118,1</td></tr>
+<tr><th scope="row">XXL</th><td>20</td><td>96,5</td><td>123,2</td></tr>
+</tbody></table></div><div class="body-data" data-unit="cale"><table class="bottoms"><caption>Rozmiar majtek · cale</caption><thead><tr><th scope="col"><span class="wide-size">Rozmiar</span><abbr class="small-size" title="Rozmiar">Rozm.</abbr></th><th scope="col">US</th><th scope="col">Talia</th><th scope="col">Biodra</th></tr></thead><tbody>
+<tr><th scope="row">XXS</th><td>00</td><td>23</td><td>33,5</td></tr>
+<tr><th scope="row">XS</th><td>0–2</td><td>24–25</td><td>34,5–35,5</td></tr>
+<tr><th scope="row">S</th><td>4–6</td><td>26–27</td><td>36,5–37,5</td></tr>
+<tr><th scope="row">M</th><td>8–10</td><td>28–29</td><td>38,5–39,5</td></tr>
+<tr><th scope="row">L</th><td>12–14</td><td>30,5–32</td><td>41–42,5</td></tr>
+<tr><th scope="row">XL</th><td>16–18</td><td>34–36</td><td>44,5–46,5</td></tr>
+<tr><th scope="row">XXL</th><td>20</td><td>38</td><td>48,5</td></tr>
+</tbody></table></div></div><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Jeśli wymiary wskazują dwa różne rozmiary, kieruj się obwodem bioder.</p></div></div><aside class="measurements g-brief"><h3>Jak się zmierzyć?</h3><svg aria-hidden="true" class="fit-drawing drawing-brief" viewBox="0 166 320 219" fill="none" stroke="#3f3036" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/><g transform="translate(320 0)scale(-1 1)"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/></g><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/><g transform="translate(320 0)scale(-1 1)"><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/></g><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/><g transform="translate(320 0)scale(-1 1)"><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/></g><path class="anatomy" d="M159 235q-2 8 2 7l1-2"/><g stroke="#b12f5d"><path d="M112 202 Q160 211 208 202v8Q160 219 112 210Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M113 204.3Q160 213.3 207 204.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M25 206H112" stroke-width="1.5"/><circle cx="25" cy="206" r="15" fill="#9f2852" stroke="none"/><text x="25" y="211.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">A</text></g><g stroke="#b12f5d"><path d="M71 307 Q160 316 249 307v8Q160 324 71 315Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M72 309.3Q160 318.3 248 309.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 311H249" stroke-width="1.5"/><circle cx="295" cy="311" r="15" fill="#9f2852" stroke="none"/><text x="295" y="316.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">B</text></g></svg><div class="steps"><div class="measure"><span class="marker">A</span><div><h4>W talii</h4><p>Pochyl się lekko w bok. Zmierz obwód w miejscu zgięcia, zostawiając pod miarką luz na jeden palec.</p></div></div><div class="measure"><span class="marker">B</span><div><h4>W biodrach</h4><p>Złącz stopy. Owiń miarkę wokół najszerszej części bioder i pośladków, równolegle do podłogi.</p></div></div></div></aside></div>
+</section>
+<section id="fit-pizamy" class="category" aria-labelledby="fit-nav-3"><h2 class="cat-name">Piżamy i odzież</h2>
+<div class="layout"><div class="chart"><div class="body-box"><div class="headrow"><h2>Piżamy i odzież</h2><div class="switch js-use units" role="group" aria-label="Jednostka miary"><button type="button" data-sel="0" aria-pressed="true">cm</button><button type="button" data-sel="1" aria-pressed="false">cale</button></div></div><p class="intro">Porównaj swoje wymiary z tabelą. Mierz ciało, a nie ubranie.</p><div class="body-data" data-unit="cm"><table class="apparel"><caption>Piżamy i odzież · cm</caption><thead><tr><th scope="col"><span class="wide-size">Rozmiar</span><abbr class="small-size" title="Rozmiar">Rozm.</abbr></th><th scope="col">US</th><th scope="col">Biust</th><th scope="col">Talia</th><th scope="col">Biodra</th></tr></thead><tbody>
+<tr><th scope="row">XXS</th><td>00</td><td>80</td><td>58,4</td><td>85</td></tr>
+<tr><th scope="row">XS</th><td>0–2</td><td>82,5–85</td><td>61–63,5</td><td>87–90</td></tr>
+<tr><th scope="row">S</th><td>4–6</td><td>87,5–90</td><td>66–68,5</td><td>92,5–95</td></tr>
+<tr><th scope="row">M</th><td>8–10</td><td>92,5–95</td><td>71–73,5</td><td>98–100</td></tr>
+<tr><th scope="row">L</th><td>12–14</td><td>99–103</td><td>77,5–81</td><td>104–108</td></tr>
+<tr><th scope="row">XL</th><td>16–18</td><td>108–113</td><td>86,5–91,5</td><td>113–118</td></tr>
+<tr><th scope="row">XXL</th><td>20</td><td>118</td><td>96,5</td><td>123</td></tr>
+</tbody></table></div><div class="body-data" data-unit="cale"><table class="apparel"><caption>Piżamy i odzież · cale</caption><thead><tr><th scope="col"><span class="wide-size">Rozmiar</span><abbr class="small-size" title="Rozmiar">Rozm.</abbr></th><th scope="col">US</th><th scope="col">Biust</th><th scope="col">Talia</th><th scope="col">Biodra</th></tr></thead><tbody>
+<tr><th scope="row">XXS</th><td>00</td><td>31,5</td><td>23</td><td>33,5</td></tr>
+<tr><th scope="row">XS</th><td>0–2</td><td>32,5–33,5</td><td>24–25</td><td>34,5–35,5</td></tr>
+<tr><th scope="row">S</th><td>4–6</td><td>34,5–35,5</td><td>26–27</td><td>36,5–37,5</td></tr>
+<tr><th scope="row">M</th><td>8–10</td><td>36,5–37,5</td><td>28–29</td><td>38,5–39,5</td></tr>
+<tr><th scope="row">L</th><td>12–14</td><td>39–40,5</td><td>30,5–32</td><td>41–42,5</td></tr>
+<tr><th scope="row">XL</th><td>16–18</td><td>42,5–44,5</td><td>34–36</td><td>44,5–46,5</td></tr>
+<tr><th scope="row">XXL</th><td>20</td><td>46,5</td><td>38</td><td>48,5</td></tr>
+</tbody></table></div></div><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Gdy wymiary wskazują różne rozmiary, przy wyborze góry kieruj się obwodem biustu, a przy wyborze dołu – obwodem bioder.</p></div><p class="fineprint">Wymiary XXS przeliczono z cali dla rozmiaru US 00 i zaokrąglono.</p></div><aside class="measurements g-full"><h3>Jak się zmierzyć?</h3><svg aria-hidden="true" class="fit-drawing drawing-full" viewBox="0 0 320 375" fill="none" stroke="#3f3036" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/><g transform="translate(320 0)scale(-1 1)"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/></g><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/><g transform="translate(320 0)scale(-1 1)"><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/></g><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/><g transform="translate(320 0)scale(-1 1)"><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/></g><path class="anatomy" d="M159 235q-2 8 2 7l1-2"/><g stroke="#b12f5d"><path d="M93 114 Q160 123 227 114v8Q160 131 93 122Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M94 116.3Q160 125.3 226 116.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 118H227" stroke-width="1.5"/><circle cx="295" cy="118" r="15" fill="#9f2852" stroke="none"/><text x="295" y="123.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">A</text></g><g stroke="#b12f5d"><path d="M112 202 Q160 211 208 202v8Q160 219 112 210Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M113 204.3Q160 213.3 207 204.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M25 206H112" stroke-width="1.5"/><circle cx="25" cy="206" r="15" fill="#9f2852" stroke="none"/><text x="25" y="211.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">B</text></g><g stroke="#b12f5d"><path d="M71 307 Q160 316 249 307v8Q160 324 71 315Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M72 309.3Q160 318.3 248 309.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 311H249" stroke-width="1.5"/><circle cx="295" cy="311" r="15" fill="#9f2852" stroke="none"/><text x="295" y="316.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">C</text></g></svg><div class="steps"><div class="measure"><span class="marker">A</span><div><h4>W biuście</h4><p>Zmierz obwód w najszerszym miejscu biustu. Opuść ramiona i oddychaj swobodnie. Miarka nie powinna uciskać.</p></div></div><div class="measure"><span class="marker">B</span><div><h4>W talii</h4><p>Pochyl się lekko w bok. Zmierz obwód w miejscu zgięcia, zostawiając pod miarką luz na jeden palec.</p></div></div><div class="measure"><span class="marker">C</span><div><h4>W biodrach</h4><p>Złącz stopy. Owiń miarkę wokół najszerszej części bioder i pośladków, równolegle do podłogi.</p></div></div></div></aside></div>
+</section>
+<section id="fit-bikini" class="category" aria-labelledby="fit-nav-4"><h2 class="cat-name">Stroje kąpielowe</h2>
+<div class="swim-options"><div class="switch js-use swim" role="group" aria-label="Część stroju kąpielowego"><button type="button" data-sel="0" aria-pressed="true">Góra bikini</button><button type="button" data-sel="1" aria-pressed="false">Dół bikini</button></div></div><div class="layout"><div class="chart"><div class="band-box" data-scale="eu">
+<div class="headrow"><h2>Góra od bikini</h2><div class="switch js-use system" role="group" aria-label="Rozmiar na metce"><button type="button" data-sel="0" aria-pressed="true">EU</button><button type="button" data-sel="1" aria-pressed="false">US</button></div></div>
+<p class="intro js-use">Wybierz obwód z metki biustonosza i odszukaj swoją miseczkę w tabeli.</p>
+<div class="bandlist js-use" role="group" aria-label="Wybierz obwód biustonosza"><button type="button" data-eu="65" data-us="30" aria-pressed="false">65</button><button type="button" data-eu="70" data-us="32" aria-pressed="false">70</button><button type="button" data-eu="75" data-us="34" aria-pressed="true">75</button><button type="button" data-eu="80" data-us="36" aria-pressed="false">80</button><button type="button" data-eu="85" data-us="38" aria-pressed="false">85</button><button type="button" data-eu="90" data-us="40" aria-pressed="false">90</button><button type="button" data-eu="95" data-us="42" aria-pressed="false">95</button></div>
+<div class="results" aria-live="polite"><div class="band-data" data-band="65"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 65 / US 30</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">65AA</th><td>30AA</td><td>XXS</td></tr>
+<tr><th scope="row">65A</th><td>30A</td><td>XXS</td></tr>
+<tr><th scope="row">65B</th><td>30B</td><td>XXS</td></tr>
+<tr><th scope="row">65C</th><td>30C</td><td>XS</td></tr>
+</tbody></table></div><div class="band-data" data-band="70"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 70 / US 32</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">70AA</th><td>32AA</td><td>XXS</td></tr>
+<tr><th scope="row">70A</th><td>32A</td><td>XS</td></tr>
+<tr><th scope="row">70B</th><td>32B</td><td>XS</td></tr>
+<tr><th scope="row">70C</th><td>32C</td><td>S</td></tr>
+<tr><th scope="row">70D</th><td>32D</td><td>S</td></tr>
+<tr><th scope="row">70E</th><td>32DD</td><td>S-DD</td></tr>
+</tbody></table></div><div class="band-data" data-band="75"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 75 / US 34</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">75AA</th><td>34AA</td><td>XS</td></tr>
+<tr><th scope="row">75A</th><td>34A</td><td>S</td></tr>
+<tr><th scope="row">75B</th><td>34B</td><td>S</td></tr>
+<tr><th scope="row">75C</th><td>34C</td><td>M</td></tr>
+<tr><th scope="row">75D</th><td>34D</td><td>M</td></tr>
+<tr><th scope="row">75E</th><td>34DD</td><td>S-DD</td></tr>
+</tbody></table></div><div class="band-data" data-band="80"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 80 / US 36</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">80A</th><td>36A</td><td>M</td></tr>
+<tr><th scope="row">80B</th><td>36B</td><td>M</td></tr>
+<tr><th scope="row">80C</th><td>36C</td><td>L</td></tr>
+<tr><th scope="row">80D</th><td>36D</td><td>L</td></tr>
+<tr><th scope="row">80E</th><td>36DD</td><td>M-DD</td></tr>
+</tbody></table></div><div class="band-data" data-band="85"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 85 / US 38</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">85B</th><td>38B</td><td>L</td></tr>
+<tr><th scope="row">85C</th><td>38C</td><td>L</td></tr>
+<tr><th scope="row">85D</th><td>38D</td><td>XL</td></tr>
+</tbody></table></div><div class="band-data" data-band="90"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 90 / US 40</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">90B</th><td>40B</td><td>XL</td></tr>
+<tr><th scope="row">90C</th><td>40C</td><td>XL</td></tr>
+<tr><th scope="row">90D</th><td>40D</td><td>XXL</td></tr>
+</tbody></table></div><div class="band-data" data-band="95"><table class="alpha-table"><caption>Stroje kąpielowe · Obwód EU 95 / US 42</caption><thead><tr><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">Góra bikini</th></tr></thead><tbody>
+<tr><th scope="row">95AA</th><td>42AA</td><td>XXL</td></tr>
+<tr><th scope="row">95A</th><td>42A</td><td>XXL</td></tr>
+<tr><th scope="row">95B</th><td>42B</td><td>XXL</td></tr>
+<tr><th scope="row">95C</th><td>42C</td><td>XXL</td></tr>
+<tr><th scope="row">95D</th><td>42D</td><td>XXL</td></tr>
+</tbody></table></div></div></div><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Przy obwodzie US 28 rozmiary 28AA, 28A i 28B odpowiadają XXS, a 28C odpowiada XS. Górę i dół bikini możesz dobrać osobno.</p></div></div><aside class="measurements g-bra"><h3>Jak się zmierzyć?</h3><svg aria-hidden="true" class="fit-drawing drawing-bra" viewBox="0 -1 320 260" fill="none" stroke="#3f3036" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/><g transform="translate(320 0)scale(-1 1)"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/></g><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/><g transform="translate(320 0)scale(-1 1)"><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/></g><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/><g transform="translate(320 0)scale(-1 1)"><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/></g><path class="anatomy" d="M159 235q-2 8 2 7l1-2"/><g stroke="#b12f5d"><path d="M96 76 Q160 85 224 76v8Q160 93 96 84Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M97 78.3Q160 87.3 223 78.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M25 80H96" stroke-width="1.5"/><circle cx="25" cy="80" r="15" fill="#9f2852" stroke="none"/><text x="25" y="85.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">A</text></g><g stroke="#b12f5d"><path d="M93 114 Q160 123 227 114v8Q160 131 93 122Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M94 116.3Q160 125.3 226 116.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 118H227" stroke-width="1.5"/><circle cx="295" cy="118" r="15" fill="#9f2852" stroke="none"/><text x="295" y="123.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">B</text></g></svg><div class="steps"><div class="measure"><span class="marker">A</span><div><h4>Nad biustem</h4><p>Załóż biustonosz bez usztywnienia. Poprowadź miarkę od zapięcia pod pachami do miejsca, gdzie ramiączka łączą się z miseczkami.</p></div></div><div class="measure"><span class="marker">B</span><div><h4>W biuście</h4><p>Zmierz obwód w najszerszym miejscu biustu. Opuść ramiona i oddychaj swobodnie. Miarka nie powinna uciskać.</p></div></div></div></aside></div><div class="layout"><div class="chart"><div class="body-box"><div class="headrow"><h2>Dół od bikini</h2><div class="switch js-use units" role="group" aria-label="Jednostka miary"><button type="button" data-sel="0" aria-pressed="true">cm</button><button type="button" data-sel="1" aria-pressed="false">cale</button></div></div><p class="intro">Dobierz dół bikini do obwodu talii i bioder.</p><div class="body-data" data-unit="cm"><table class="bottoms"><caption>Dół od bikini · cm</caption><thead><tr><th scope="col"><span class="wide-size">Rozmiar</span><abbr class="small-size" title="Rozmiar">Rozm.</abbr></th><th scope="col">US</th><th scope="col">Talia</th><th scope="col">Biodra</th></tr></thead><tbody>
+<tr><th scope="row">XXS</th><td>00</td><td>58,4</td><td>85</td></tr>
+<tr><th scope="row">XS</th><td>0–2</td><td>61–63,5</td><td>87–90</td></tr>
+<tr><th scope="row">S</th><td>4–6</td><td>66–68,5</td><td>92,5–95</td></tr>
+<tr><th scope="row">M</th><td>8–10</td><td>71–73,5</td><td>98–100</td></tr>
+<tr><th scope="row">L</th><td>12–14</td><td>77,5–81</td><td>104–108</td></tr>
+<tr><th scope="row">XL</th><td>16–18</td><td>86,5–91,4</td><td>113–118,1</td></tr>
+<tr><th scope="row">XXL</th><td>20</td><td>96,5</td><td>123,2</td></tr>
+</tbody></table></div><div class="body-data" data-unit="cale"><table class="bottoms"><caption>Dół od bikini · cale</caption><thead><tr><th scope="col"><span class="wide-size">Rozmiar</span><abbr class="small-size" title="Rozmiar">Rozm.</abbr></th><th scope="col">US</th><th scope="col">Talia</th><th scope="col">Biodra</th></tr></thead><tbody>
+<tr><th scope="row">XXS</th><td>00</td><td>23</td><td>33,5</td></tr>
+<tr><th scope="row">XS</th><td>0–2</td><td>24–25</td><td>34,5–35,5</td></tr>
+<tr><th scope="row">S</th><td>4–6</td><td>26–27</td><td>36,5–37,5</td></tr>
+<tr><th scope="row">M</th><td>8–10</td><td>28–29</td><td>38,5–39,5</td></tr>
+<tr><th scope="row">L</th><td>12–14</td><td>30,5–32</td><td>41–42,5</td></tr>
+<tr><th scope="row">XL</th><td>16–18</td><td>34–36</td><td>44,5–46,5</td></tr>
+<tr><th scope="row">XXL</th><td>20</td><td>38</td><td>48,5</td></tr>
+</tbody></table></div></div><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Jeśli wymiary wskazują dwa różne rozmiary, kieruj się obwodem bioder.</p></div></div><aside class="measurements g-brief"><h3>Jak się zmierzyć?</h3><svg aria-hidden="true" class="fit-drawing drawing-brief" viewBox="0 166 320 219" fill="none" stroke="#3f3036" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/><g transform="translate(320 0)scale(-1 1)"><path d="M141 -5c1 19-1 21-8 25-12 7-32 8-45 13-12 5-16 15-17 34-1 26 0 49-3 73-2 16-9 31-11 48-4 30 4 60-1 103l-5 47M95 80c-1 19-10 73-13 90-3 21-2 32-3 44-1 12-1 24-4 42l-4 32"/>
+<path d="M93 62c-2 14 7 31 8 39l1 47c2 26 14 43 12 63-1 20-12 27-25 52-19 35-23 74-14 144M154 353c1 9 5 18 4 52"/>
+<path class="anatomy" d="M112 36q11 0 22 5 9 5 17 4m-15-26c3 6 9 10 10 17M97 89l-4-9m-25 110c1-8 3-13 6-18m40 84c7 6 11 12 14 23m-21-37q7-10 8-17"/>
+<path class="shade" d="M96 90C95 68 88 37 112 28 81 31 68 40 72 88c3-39 8-44 14-47q2 30 10 49Zm18 98c3 34-7 47-25 76-14 22-21 65-17 98 3-49 10-64 18-78l7-2-2-11c11-23 36-54 19-83Zm-36 6-10 71-7 47 9-34 7-40z"/></g><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/><g transform="translate(320 0)scale(-1 1)"><path d="M111 26c-3 21-3 38-2 55h5q-1-34 2-56Z" fill="#efb9c9" stroke-width="1.3"/>
+<path d="M102 104q-8 21-1 51 23 9 59 3v-26Z" fill="#efb3c6"/>
+<path d="M109 79Q95 96 95 118c0 26 18 39 38 35 15-2 24-13 25-29-14-20-31-34-44-46Z" fill="#fbdde6"/>
+<path class="shade" d="M97 111q3 32 24 35 24 4 37-22-5 28-27 29-38 2-34-42Z"/>
+<path d="M96 113c12 3 24-3 35-13q8 14 26 23M111 81q15 19 32 32" stroke="#af6f83" stroke-width="1.15"/>
+<path d="M108 85c14 19 32 30 49 42M100 135c11 15 37 21 52 2M109 59h5m-5 4h5" stroke="#af6f83" stroke-width="1.1" stroke-dasharray="2.8 3"/>
+<path d="M160 129q-12-8-11-1-1 5 10 2l-6 8" stroke-width="1.2" fill="#eeaac1"/></g><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/><g transform="translate(320 0)scale(-1 1)"><path d="M160 281c-26 0-52-11-72-15l-5 13c29 13 46 33 61 61 4 9 6 14 16 15" fill="#fbdde6"/>
+<path d="M160 287c-29 0-49-10-74-16m-1 3c29 12 54 40 65 68" stroke-width="1.25" stroke="#af6f83"/>
+<path d="M130 282c1 12-1 20-4 24m34-19q-9-5-9-1t9 1l-5 6" stroke-width="1.15" stroke="#c48195"/></g><path class="anatomy" d="M159 235q-2 8 2 7l1-2"/><g stroke="#b12f5d"><path d="M112 202 Q160 211 208 202v8Q160 219 112 210Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M113 204.3Q160 213.3 207 204.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M25 206H112" stroke-width="1.5"/><circle cx="25" cy="206" r="15" fill="#9f2852" stroke="none"/><text x="25" y="211.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">A</text></g><g stroke="#b12f5d"><path d="M71 307 Q160 316 249 307v8Q160 324 71 315Z" fill="#ffc2d7" stroke-width="1.3"/><path d="M72 309.3Q160 318.3 248 309.3" stroke-width="3.5" stroke-dasharray="1 5" stroke-linecap="butt"/>
+    <path d="M295 311H249" stroke-width="1.5"/><circle cx="295" cy="311" r="15" fill="#9f2852" stroke="none"/><text x="295" y="316.6" font-family="FitText,Arial,sans-serif" font-size="16.5" fill="white" stroke="none" text-anchor="middle" font-weight="700">B</text></g></svg><div class="steps"><div class="measure"><span class="marker">A</span><div><h4>W talii</h4><p>Pochyl się lekko w bok. Zmierz obwód w miejscu zgięcia, zostawiając pod miarką luz na jeden palec.</p></div></div><div class="measure"><span class="marker">B</span><div><h4>W biodrach</h4><p>Złącz stopy. Owiń miarkę wokół najszerszej części bioder i pośladków, równolegle do podłogi.</p></div></div></div></aside></div>
+</section>
+<section id="fit-kapcie" class="category" aria-labelledby="fit-nav-5"><h2 class="cat-name">Kapcie i klapki</h2>
+<div class="shoe-content"><div class="headrow"><h2>Kapcie i klapki</h2></div><p class="intro">Znajdź rozmiar noszonego obuwia w odpowiedniej kolumnie.</p><table class="shoe-table"><caption>Kapcie i klapki – rozmiary damskie</caption><thead><tr><th scope="col">Rozmiar</th><th scope="col">EU (PL)</th><th scope="col">US</th><th scope="col">UK</th></tr></thead><tbody>
+<tr><th scope="row">S</th><td>35–36</td><td>5–6</td><td>3–4</td></tr>
+<tr><th scope="row">M</th><td>37–38</td><td>7–8</td><td>5–6</td></tr>
+<tr><th scope="row">L</th><td>39–40</td><td>9–10</td><td>7–8</td></tr>
+</tbody></table><div class="hint"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="10" r="8.35"/><path d="M10 9.25v4.5M10 6.1v.1" stroke-width="1.8"/></svg><p>Jeśli Twój rozmiar wypada pomiędzy dwoma rozmiarami z tabeli, wybierz większy.</p></div></div>
+</section>
+</div>
+</main>
+<!-- Dane referencyjne do aktualizacji tabel
+Metoda pomiaru nad biustem i w biuście, polski przewodnik
+https://pl.victoriassecret.com/pl/vs/bras/how-to-measure-bras
+Oznaczenia międzynarodowe i rozmiarówka odzieży
+https://customercare.victoriassecret.com/articles/Knowledge/2052
+https://customercare.victoriassecret.com/articles/Knowledge/2051
+Braletki (tabela głównej linii), majtki oraz obuwie domowe
+https://customercare.victoriassecret.com/articles/Knowledge/2054
+https://customercare.victoriassecret.com/articles/Knowledge/2053
+https://customercare.victoriassecret.com/articles/Knowledge/2061
+Tabela metryczna bielizny, majtek, bikini oraz kontrola XXS
+https://www.victoriassecret.com.au/vssizechart.html
+-->
+<script>
+(() => {
+  'use strict';
+  const root = document.getElementById('pl-fit');
+  const all = (q, node=root) => Array.from(node.querySelectorAll(q));
+  const panels = all('.category'), tabs = all('.tabs a');
+  const select = (elements, current) => {
+    elements.forEach(b => b.setAttribute('aria-pressed', String(b===current)));
+  };
+  const show = (list,i) => list.forEach((el,idx) => el.hidden=idx!==i);
+  const chooseTab = i => {
+    tabs.forEach((a,n) => {
+      a.setAttribute('aria-selected',String(i===n));
+      a.tabIndex = n===i ? 0 : -1;
+    });
+    show(panels,i);
+  };
+  function band(box,target) {
+    const list = all('.bandlist button',box);
+    select(list,target);
+    show(all('.band-data',box),list.indexOf(target));
+    const code=target.textContent;
+    const figure=box.querySelector('.num');
+    if (figure) {
+      figure.textContent=code;
+      box.querySelector('.example').textContent=code+'B';
+    }
+  }
+  function system(idx) {
+    all('.band-box').forEach(box => {
+      const name=idx===0?'eu':'us';
+      box.dataset.scale=name;
+      const sys=all('.system button',box);
+      select(sys,sys[idx]);
+      all('.bandlist button',box).forEach(b=>b.textContent=b.dataset[name]);
+      band(box,box.querySelector('.bandlist [aria-pressed=true]'));
+    });
+  }
+  function units(idx) {
+    all('.body-box').forEach(box=>{
+      const units=all('.units button',box);
+      select(units,units[idx]);
+      show(all('.body-data',box),idx);
+    });
+  }
+  function swim(idx) {
+    const buttons=all('.swim button');
+    select(buttons,buttons[idx]);
+    show(all('#fit-bikini .layout'),idx);
+  }
+  root.querySelector('.tabs').setAttribute('role','tablist');
+  tabs.forEach((a,i) => {
+    a.setAttribute('role','tab');
+    a.setAttribute('aria-controls',panels[i].id);
+    panels[i].setAttribute('role','tabpanel');
+    panels[i].tabIndex=0;
+    a.addEventListener('click',e => {e.preventDefault();chooseTab(i);});
+    a.addEventListener('keydown',e=>{
+      const direction={ArrowRight:1,ArrowLeft:-1,ArrowDown:3,ArrowUp:-3}[e.key];
+      if(e.key===' ') {e.preventDefault();chooseTab(i);return;}
+      if(!direction && e.key!=='Home' && e.key!=='End')return;
+      if(Math.abs(direction)===3 && tabs[3].offsetTop===tabs[0].offsetTop)return;
+      e.preventDefault();
+      const next=e.key==='Home'?0:e.key==='End'?tabs.length-1:(i+direction+tabs.length)%tabs.length;
+      chooseTab(next);tabs[next].focus();
+    });
+  });
+  root.addEventListener('click', e=>{
+    const b=e.target.closest('button');
+    if(!b)return;
+    if(b.classList.contains('print-only-button')) {window.print();return;}
+    if(b.dataset.eu) {
+      all('.band-box').forEach(box=>{
+        const other=box.querySelector('.bandlist [data-eu="'+b.dataset.eu+'"]');
+        if(other)band(box,other);
+      });
+      return;
+    }
+    const idx=Number(b.dataset.sel);
+    if(b.closest('.system'))system(idx);
+    if(b.closest('.units'))units(idx);
+    if(b.closest('.swim'))swim(idx);
+  });
+  chooseTab(Math.max(0,panels.findIndex(p=>location.hash==='#'+p.id)));
+  units(0);system(0);swim(0);
+  root.classList.add('enhanced');
+})();
+
+</script>
+</body>
+</html>
